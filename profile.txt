@@ -1,0 +1,4 @@
+My name is Kingsley agu, i am currently learning about cloud computing AI and Devops
+My career goal is to become a system developer basically just a cracked software engineer, I am especailly interested in systems, workflows, AI and RAG
+I have experience with rust, go, typescript, python, docker etc, i am building projects on Nextwork to grow my hands on skill
+For fun i enjoy learning about AI, A fun fact about me is that i am definitely not a robot :)
