@@ -98,16 +98,6 @@ http://127.0.0.1:8000/ask?question=What%20is%20Kingsley%20learning%20about
 ```
 
 ## Notes
-
-- `chroma_db/` is generated locally and is ignored by Git.
-- `venv/` and `__pycache__/` are also ignored.
 - Right now, `profile.txt` is chunked line by line.
 - If you update `profile.txt`, run `build_knowledge_base.py` again to refresh the vector database.
 
-## Suggested Repo Name
-
-`personal-profile-rag-api`
-
-## Suggested Repo Description
-
-`A simple FastAPI RAG project that indexes a personal profile.txt file into ChromaDB with Ollama embeddings and answers questions from retrieved context.`
